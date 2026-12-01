@@ -16,10 +16,10 @@ author_profile: true
 
 ## Competitions
 
+- **Dec 2026** — Second Prize (Fujian Province), China Undergraduate Mathematical Contest in Modeling (CUMCM)
 - **Oct 2026** — First Prize (National), China Robot Competition
 - **Aug 2026** — Second Prize (National), China Robot Competition (Special Session)
 - **Mar 2026** — Second Prize, RoboMaster University League Competition
-- **Dec 2025** — Third Prize (Fujian Province), China Undergraduate Mathematical Contest in Modeling (CUMCM)
 - **Oct 2025** — Second Prize (National), China Robot Competition
 - **Jun 2025** — First Prize, Fuzhou University Robotics Competition
 - **May 2025** — Second Prize (Fujian Division), Lanqiao Cup National Software and IT Talent Competition
