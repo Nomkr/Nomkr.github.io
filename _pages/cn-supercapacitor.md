@@ -29,3 +29,10 @@ lang: cn
 </div>
 
 比赛期间，我负责英雄机器人（图 3）的全部硬件电路研制和整车走线。起初我以为走线是一项比较简单的工作，实际动手后才体会到整车理线的复杂。在 RoboMaster 高强度对抗中，电路安全和线路连接的可靠性直接关系到机器人能否正常运行。
+
+<figure style="width: 95%; margin-inline: auto;">
+  <video controls playsinline preload="metadata" aria-label="项目视频" style="display: block; width: 100%; height: auto;">
+    <source src="{{ '/assets/video/supercapacitor-demo.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <figcaption>项目视频 · <a href="{{ '/assets/video/supercapacitor-demo.mp4' | relative_url }}">打开 MP4 视频</a></figcaption>
+</figure>

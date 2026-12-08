@@ -28,3 +28,10 @@ I used a four-switch buck–boost converter with an STM32F334 microcontroller. S
 </div>
 
 I was responsible for developing all the hardware circuits and routing the wiring on the Hero robot (Figure 3). I initially expected the wiring to be straightforward. Routing it through the whole robot showed me how much care it takes. Under the demands of a RoboMaster match, safe circuits and reliable connections are essential to keeping the robot running.
+
+<figure style="width: 95%; margin-inline: auto;">
+  <video controls playsinline preload="metadata" aria-label="Project video" style="display: block; width: 100%; height: auto;">
+    <source src="{{ '/assets/video/supercapacitor-demo.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <figcaption>Project video · <a href="{{ '/assets/video/supercapacitor-demo.mp4' | relative_url }}">Open the MP4 video</a></figcaption>
+</figure>
