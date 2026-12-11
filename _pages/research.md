@@ -16,7 +16,7 @@ When students of traditional Chinese medicine practice hypothenar rolling, each 
 
 ## My contribution
 
-I carried out this project independently. I used an STM32 microcontroller to collect data from two inertial measurement units (IMUs) and a 48-channel pressure array, and built a Unity application to receive, display, and record the data. I tracked an ArUco marker on the hand with stereo cameras and reconstructed the 3D path of its center as a reference. I then compared several time-series models and designed experiments to test whether calibration on the first recording improved trajectory estimates on subsequent recordings after the glove was put on again.
+I carried out this project independently. I used an STM32 microcontroller to collect data from two inertial measurement units (IMUs) and a 48-channel pressure array, and built a Unity application to receive, display, and record the data. I tracked an ArUco marker on the hand with stereo cameras and reconstructed the 3D path of its center as a reference. To avoid the trajectory drift that accumulates when integrating acceleration with an IMU bias, I feed the raw acceleration readings directly into the network. I then compared several time-series models and designed experiments to test whether calibration on the first recording improved trajectory estimates on subsequent recordings after the glove was put on again.
 
 <figure style="width: 74.8%; max-width: 29.92rem; margin-inline: 0;">
   <img src="{{ '/images/unity.jpg' | relative_url }}" alt="Unity acquisition interface showing readings from both IMUs and a contact pressure heatmap" style="object-view-box: inset(23.5% 19.3% 14.9% 31.6%);">
